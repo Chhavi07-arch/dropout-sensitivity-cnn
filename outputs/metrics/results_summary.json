@@ -69,7 +69,7 @@
       ]
     },
     "epochs_trained": 14,
-    "train_time_sec": 173.52127194404602,
+    "train_time_sec": 192.75523781776428,
     "num_params": 225034,
     "train_acc": 0.997259259223938,
     "val_acc": 0.9913333058357239,
@@ -165,7 +165,7 @@
       ]
     },
     "epochs_trained": 18,
-    "train_time_sec": 233.52276492118835,
+    "train_time_sec": 282.49442195892334,
     "num_params": 225034,
     "train_acc": 0.9950740933418274,
     "val_acc": 0.9915000200271606,
@@ -269,7 +269,7 @@
       ]
     },
     "epochs_trained": 20,
-    "train_time_sec": 256.485191822052,
+    "train_time_sec": 311.74782371520996,
     "num_params": 225034,
     "train_acc": 0.9814814925193787,
     "val_acc": 0.9915000200271606,
@@ -373,7 +373,7 @@
       ]
     },
     "epochs_trained": 20,
-    "train_time_sec": 283.16695189476013,
+    "train_time_sec": 312.45051407814026,
     "num_params": 225034,
     "train_acc": 0.9459074139595032,
     "val_acc": 0.9850000143051147,
